@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cloud Engineer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071426;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0b1f38;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 1px solid #123b65;
+        }
+
+        header h2 {
+            color: #27baff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+        }
+
+        nav a:hover {
+            color: #27baff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #071426, #10345c);
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            color: #27baff;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #168bdb;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        section h2 {
+            color: #27baff;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        .card {
+            background: #102944;
+            padding: 25px;
+            margin: 15px 0;
+            border: 1px solid #174a76;
+            border-radius: 10px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skills span {
+            background: #123c61;
+            padding: 12px 22px;
+            border-radius: 6px;
+            color: #62ceff;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        footer {
+            background: #0b1f38;
+            text-align: center;
+            padding: 20px;
+            color: #a9c5dc;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Hello, I am Your Name</h1>
+        <p>Aspiring Cloud Engineer | AWS Learner</p>
+        <p>Welcome to my personal portfolio website.</p>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+            <p>
+                I am a BCA Cloud and Cyber Security student.
+                I am learning Cloud Computing, AWS, Networking
+                and Linux. My goal is to become a skilled
+                Cloud Engineer.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>AWS S3</span>
+            <span>Cloud Computing</span>
+            <span>Linux Basics</span>
+            <span>Networking Basics</span>
+            <span>Python Basics</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                Created a personal portfolio website using HTML
+                and hosted it on Amazon S3 Static Website Hosting.
+            </p>
+            <p>Technologies: HTML, CSS, AWS S3</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="card">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>Cloud and Cyber Security</p>
+            <p>IIMT University</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="card contact">
+            <p>Thank you for visiting my portfolio!</p>
+            <p>Email: Add your professional email here</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 My Cloud Engineer Portfolio</p>
+        <p>Built with HTML, CSS and AWS S3</p>
+    </footer>
+
+</body>
+
+</html>
